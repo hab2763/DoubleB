@@ -10,8 +10,24 @@ body {
     margin-top: 0;
     color: #ca9ee6;
 }
+.text {
+    text-align: left;
+    color: rgb(239, 239, 239);
+    font-size: 17px;
+    max-width: 90ch;
+    margin: 0 auto;
+    margin-top: 60px;
+}
+.code {
+    text-align: center;
+}
+h2 {
+    margin-bottom: 100px;
+    margin-top: 100px;
+}
 a {
     padding-top: 30px;
+
     display: inline-block;
     text-decoration: none;
 }
